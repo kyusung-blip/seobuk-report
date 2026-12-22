@@ -107,6 +107,16 @@ table.mini td.num { text-align:right; font-variant-numeric:tabular-nums; }
 .stSelectbox [data-baseweb="select"] input { color:#0F172A !important; }
 .stSelectbox [data-baseweb="select"] svg { fill:#0F172A !important; color:#0F172A !important; }
 [data-testid="stCaptionContainer"], .stCaption { color:#475569 !important; }
+
+/* --- 오른쪽 스크롤바 항상 선명하게 표시 --- */
+html, body, [data-testid="stAppViewContainer"], section.main {
+  scrollbar-width: auto !important;
+  scrollbar-color: #64748B #E2E8F0 !important;
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #E2E8F0; }
+::-webkit-scrollbar-thumb { background: #64748B; border-radius: 6px; border: 2px solid #E2E8F0; }
+::-webkit-scrollbar-thumb:hover { background: #0A224E; }
 /* --- 사진: 구간별 3칸 동일 크기 + 클릭 시 원본 크기 --- */
 .ph-sec { margin:16px 0 6px; }
 .ph-head { background:linear-gradient(135deg,#0A224E 0%,#14489E 100%); color:#fff; font-weight:800; text-align:center;
