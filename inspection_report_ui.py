@@ -28,7 +28,7 @@ APP_CSS = """
 [data-testid="collapsedControl"], [data-testid="stToolbar"], [data-testid="stDecoration"],
 [data-testid="stStatusWidget"], header[data-testid="stHeader"], footer { display:none !important; }
 .block-container { padding-top: 1.3rem !important; padding-bottom: 4rem !important; max-width: 1080px; }
-.stApp, [data-testid="stAppViewContainer"] { background: #EEF2F7 !important; }
+.stApp, [data-testid="stAppViewContainer"] { background: #EEF2F7 !important; color: #0F172A !important; color-scheme: light; }
 
 /* --- 히어로 --- */
 .hero { background: linear-gradient(135deg,#0A224E 0%,#14489E 100%); color:#fff; padding:1.3rem 1.6rem;
@@ -46,7 +46,7 @@ APP_CSS = """
 .rpt-head .d { margin-left:auto; text-align:right; color:#BFDBFE; font-size:.8rem; }
 
 /* --- 카드 --- */
-.rpt-card { background:#fff; border:1px solid #E2E8F0; border-radius:12px; padding:14px 18px; margin:10px 0;
+.rpt-card { background:#fff; color:#0F172A; border:1px solid #E2E8F0; border-radius:12px; padding:14px 18px; margin:10px 0;
             box-shadow:0 1px 4px rgba(15,23,42,.05); }
 .rpt-card h3 { font-size:1.02rem; font-weight:800; color:#0A224E; margin:0 0 10px 0;
                padding-bottom:6px; border-bottom:2px solid #E2E8F0; }
@@ -60,7 +60,7 @@ table.chk-table { table-layout:fixed; }
 table.chk-table th { background:#F1F5F9; }
 .chk-group { margin-bottom:12px; break-inside:avoid; page-break-inside:avoid; }
 .chk-title { font-weight:800; color:#0A224E; margin:6px 0 4px; }
-.abn-item { margin:3px 0; }
+.abn-item { margin:3px 0; color:#1E293B; }
 .sec-no { display:inline-block; font-size:.68rem; font-weight:800; letter-spacing:.05em; color:#fff; background:#0A224E;
           border-radius:6px; padding:2px 7px 1px; margin-right:8px; vertical-align:2px; }
 .sec-head { display:flex; align-items:center; font-size:1.35rem; font-weight:800; color:#0A224E; margin:1.1rem 0 .45rem; }
@@ -83,14 +83,30 @@ table.chk-table th { background:#F1F5F9; }
 .part-list { font-size:.88rem; color:#334155; margin:2px 0 6px 0; }
 table.mini { width:100%; border-collapse:collapse; font-size:.88rem; }
 table.mini th { background:#F1F5F9; color:#0A224E; text-align:left; padding:5px 8px; border:1px solid #E2E8F0; }
-table.mini td { padding:5px 8px; border:1px solid #E2E8F0; }
+table.mini td { padding:5px 8px; border:1px solid #E2E8F0; color:#1E293B; background:#fff; }
 table.mini td.num { text-align:right; font-variant-numeric:tabular-nums; }
-.bad { color:#DC2626; font-weight:800; }
-.good { color:#059669; }
+.bad { color:#DC2626 !important; font-weight:800; }
+.good { color:#059669 !important; }
 .stat-row { display:flex; gap:10px; flex-wrap:wrap; margin-top:8px; }
-.stat { background:#F8FAFC; border:1px solid #E2E8F0; border-radius:8px; padding:6px 12px; font-size:.82rem; }
+.stat { background:#F8FAFC; border:1px solid #E2E8F0; border-radius:8px; padding:6px 12px; font-size:.82rem; color:#334155; }
 .stat b { font-size:.95rem; color:#0A224E; }
 .summary-text { white-space:pre-wrap; font-size:.95rem; line-height:1.55; color:#1E293B; }
+
+/* --- 다크 모드에서도 상단 버튼·언어 드롭다운 선명하게 고정 --- */
+.stDownloadButton button, .stButton button {
+  background:#fff !important; color:#0A224E !important; border:1px solid #CBD5E1 !important; font-weight:700 !important;
+}
+.stDownloadButton button p, .stButton button p { color:#0A224E !important; }
+.stDownloadButton button:hover, .stButton button:hover {
+  background:#F1F5F9 !important; border-color:#94A3B8 !important; color:#0A224E !important;
+}
+.stSelectbox [data-baseweb="select"] > div {
+  background:#fff !important; color:#0F172A !important; border:1px solid #CBD5E1 !important;
+}
+.stSelectbox [data-baseweb="select"] div, .stSelectbox [data-baseweb="select"] span,
+.stSelectbox [data-baseweb="select"] input { color:#0F172A !important; }
+.stSelectbox [data-baseweb="select"] svg { fill:#0F172A !important; color:#0F172A !important; }
+[data-testid="stCaptionContainer"], .stCaption { color:#475569 !important; }
 /* --- 사진: 구간별 3칸 동일 크기 + 클릭 시 원본 크기 --- */
 .ph-sec { margin:16px 0 6px; }
 .ph-head { background:linear-gradient(135deg,#0A224E 0%,#14489E 100%); color:#fff; font-weight:800; text-align:center;
