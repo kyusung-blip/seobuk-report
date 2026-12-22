@@ -1,0 +1,7 @@
+streamlit
+google-auth
+google-api-python-client
+Pillow
+deep-translator
+requests
+st-copy-to-clipboard
